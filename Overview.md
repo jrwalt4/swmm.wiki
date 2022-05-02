@@ -1,4 +1,15 @@
-# Input/Output Module
+## Overview
+
+The SWMM v6 API is primarily based on the SQLite3 API. Below is a comparison of the primary objects and routines used by each library and their conceptual purpose. 
+
+|         Purpose                  | SQLite3        |     SWMM6      |
+| :------------------------------- | :------------: | :------------: |
+| Handle for database/project      | sqlite3*       | swmm6_prj*     |
+| Open a database/project          | sqlite3_open() | swmm6_open()   |
+| Handle for query/simulation step | sqlite3_stmt*  | swmm6_sim*     |
+| Get next result from query/sim   | sqlite3_step() | swmm6_step()   |
+
+## Input/Output Module
 
 Goal is to build a simulation from an external file or datasource; either a SWMM5 input file (.inp), the new default SQLite database format (.swmm), or any another format that can describe the variables needed to perform a simulation. 
 
